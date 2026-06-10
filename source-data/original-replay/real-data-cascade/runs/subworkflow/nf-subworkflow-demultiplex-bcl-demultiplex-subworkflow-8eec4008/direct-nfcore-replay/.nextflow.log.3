@@ -1,0 +1,124 @@
+Jun-10 22:12:52.996 [main] DEBUG nextflow.cli.Launcher - $> nextflow -C nextflow.config,/var/folders/mb/y28gj4fn6t5dqqszncs1cy3h0000gn/T//direct-nfcore-demux-canary.2GY1YU/local-no-tower.config run . -profile local_stub -stub-run -ansi-log false -work-dir work_stub --flowcell_tar /var/folders/mb/y28gj4fn6t5dqqszncs1cy3h0000gn/T//direct-nfcore-demux-canary.2GY1YU/flowcell.tar.gz --samplesheet /var/folders/mb/y28gj4fn6t5dqqszncs1cy3h0000gn/T//direct-nfcore-demux-canary.2GY1YU/SampleSheet.csv --outdir /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/stub_results
+Jun-10 22:12:53.046 [main] INFO  nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.4
+Jun-10 22:12:53.059 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/Users/evan/.nextflow/plugins; core-plugins: nf-amazon@3.4.4,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.5,nf-k8s@1.2.2,nf-tower@1.17.5,nf-wave@1.16.1
+Jun-10 22:12:53.079 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Jun-10 22:12:53.079 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Jun-10 22:12:53.081 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Jun-10 22:12:53.095 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Jun-10 22:12:53.211 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Jun-10 22:12:53.654 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/nextflow.config
+Jun-10 22:12:53.654 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /var/folders/mb/y28gj4fn6t5dqqszncs1cy3h0000gn/T/direct-nfcore-demux-canary.2GY1YU/local-no-tower.config
+Jun-10 22:12:53.661 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `local_stub`
+Jun-10 22:12:53.709 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `local_stub`
+Jun-10 22:12:53.719 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [local_stub, docker]
+Jun-10 22:12:53.752 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Jun-10 22:12:53.752 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Jun-10 22:12:53.762 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /Users/evan/.nextflow/secrets/store.json
+Jun-10 22:12:53.764 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@7b477141] - activable => nextflow.secret.LocalSecretsProvider@7b477141
+Jun-10 22:12:53.780 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Jun-10 22:12:53.789 [main] INFO  nextflow.cli.CmdRun - Launching `./main.nf` [astonishing_leakey] DSL2 - revision: 656c3b21f4
+Jun-10 22:12:53.815 [main] DEBUG nextflow.Session - Session UUID: 69d2117a-f7be-4233-b6fe-16394367028e
+Jun-10 22:12:53.815 [main] DEBUG nextflow.Session - Run name: astonishing_leakey
+Jun-10 22:12:53.815 [main] DEBUG nextflow.Session - Executor pool size: 10
+Jun-10 22:12:53.818 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Jun-10 22:12:53.822 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=30; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jun-10 22:12:53.917 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.4 build 11173
+  Created: 10-02-2026 15:17 UTC (16:17 CEST)
+  System: Mac OS X 26.5
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 25.0.2
+  Encoding: UTF-8 (UTF-8)
+  Process: 60605@G4XDJ45WKK [192.168.0.113]
+  CPUs: 10 - Mem: 32 GB (68.4 MB) - Swap: 3 GB (1.1 GB)
+Jun-10 22:12:53.927 [main] DEBUG nextflow.Session - Work-dir: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/work_stub [Mac OS X]
+Jun-10 22:12:53.928 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/bin
+Jun-10 22:12:53.933 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Jun-10 22:12:53.948 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Jun-10 22:12:53.949 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Jun-10 22:12:53.968 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Jun-10 22:12:53.975 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 11; maxThreads: 1000
+Jun-10 22:12:54.019 [main] DEBUG nextflow.Session - Session start
+Jun-10 22:12:54.153 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Jun-10 22:12:54.772 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNTAR_FLOWCELL` matches process UNTAR_FLOWCELL
+Jun-10 22:12:54.773 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UNTAR_FLOWCELL` matches process UNTAR_FLOWCELL
+Jun-10 22:12:54.774 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Jun-10 22:12:54.774 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-10 22:12:54.780 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Jun-10 22:12:54.786 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=10; memory=32 GB; capacity=10; pollInterval=100ms; dumpInterval=5m
+Jun-10 22:12:54.788 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Jun-10 22:12:54.799 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'UNTAR_FLOWCELL': maxForks=0; fair=false; array=0
+Jun-10 22:12:54.848 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BCLCONVERT` matches process BCL_DEMULTIPLEX:BCLCONVERT
+Jun-10 22:12:54.850 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Jun-10 22:12:54.850 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-10 22:12:54.851 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BCL_DEMULTIPLEX:BCLCONVERT': maxForks=0; fair=false; array=0
+Jun-10 22:12:54.874 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MULTIQCSAV` matches process BCL_DEMULTIPLEX:MULTIQCSAV
+Jun-10 22:12:54.875 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Jun-10 22:12:54.875 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-10 22:12:54.875 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BCL_DEMULTIPLEX:MULTIQCSAV': maxForks=0; fair=false; array=0
+Jun-10 22:12:54.883 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: BCL_DEMULTIPLEX:MULTIQCSAV, BCL_DEMULTIPLEX:BCLCONVERT, BCL2FASTQ, MULTIQCSAV, UNTAR_FLOWCELL, BCLCONVERT, UNTAR
+Jun-10 22:12:54.885 [main] DEBUG nextflow.Session - Igniting dataflow network (12)
+Jun-10 22:12:54.886 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > UNTAR_FLOWCELL
+Jun-10 22:12:54.886 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BCL_DEMULTIPLEX:BCLCONVERT
+Jun-10 22:12:54.886 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BCL_DEMULTIPLEX:MULTIQCSAV
+Jun-10 22:12:54.886 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_cf48e6623f18c9f9: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/main.nf
+  Script_cf3c75cc761e4dfa: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/repos/nf-core-demultiplex-1.7.1/modules/nf-core/untar/main.nf
+  Script_0672063ff7d224a4: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/repos/nf-core-demultiplex-1.7.1/modules/nf-core/bcl2fastq/main.nf
+  Script_bbe4e08335f7f7bb: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/repos/nf-core-demultiplex-1.7.1/modules/nf-core/multiqcsav/main.nf
+  Script_702b0d37941074a3: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/repos/nf-core-demultiplex-1.7.1/modules/nf-core/bclconvert/main.nf
+  Script_cf284fda03057a13: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/repos/nf-core-demultiplex-1.7.1/subworkflows/nf-core/bcl_demultiplex/main.nf
+Jun-10 22:12:54.887 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Jun-10 22:12:54.887 [main] DEBUG nextflow.Session - Session await
+Jun-10 22:12:54.973 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-10 22:12:54.974 [Task submitter] INFO  nextflow.Session - [cf/46baed] Submitted process > UNTAR_FLOWCELL (flowcell.tar.gz)
+Jun-10 22:12:55.114 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: UNTAR_FLOWCELL (flowcell.tar.gz); status: COMPLETED; exit: 0; error: -; workDir: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/work_stub/cf/46baed42aca6c7565cf5868e697e49]
+Jun-10 22:12:55.114 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=30; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jun-10 22:12:55.136 [Actor Thread 14] ERROR nextflow.extension.OperatorImpl - @unknown
+java.nio.file.NoSuchFileException: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/work_stub/cf/46baed42aca6c7565cf5868e697e49/220422_M11111_0222_000000000-K9H97/*.xml
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.Nextflow.file0(Nextflow.groovy:141)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.Nextflow.files(Nextflow.groovy:149)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_cf284fda03057a13$_runScript_closure4$_closure9$_closure11.doCall(Script_cf284fda03057a13:65)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at org.codehaus.groovy.runtime.metaclass.TransformMetaMethod.invoke(TransformMetaMethod.java:59)
+	at groovy.lang.MetaClassImpl$3.invoke(MetaClassImpl.java:1380)
+	at org.codehaus.groovy.runtime.metaclass.TransformMetaMethod.doMethodInvoke(TransformMetaMethod.java:66)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.extension.MapOp$_apply_closure1.doCall(MapOp.groovy:56)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovyx.gpars.dataflow.operator.DataflowOperatorActor.startTask(DataflowOperatorActor.java:120)
+	at groovyx.gpars.dataflow.operator.DataflowOperatorActor.onMessage(DataflowOperatorActor.java:108)
+	at groovyx.gpars.actor.impl.SDAClosure$1.call(SDAClosure.java:43)
+	at groovyx.gpars.actor.AbstractLoopingActor.runEnhancedWithoutRepliesOnMessages(AbstractLoopingActor.java:293)
+	at groovyx.gpars.actor.AbstractLoopingActor.access$400(AbstractLoopingActor.java:30)
+	at groovyx.gpars.actor.AbstractLoopingActor$1.handleMessage(AbstractLoopingActor.java:93)
+	at groovyx.gpars.util.AsyncMessagingCore.run(AsyncMessagingCore.java:132)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Jun-10 22:12:55.142 [Actor Thread 14] DEBUG nextflow.Session - Session aborted -- Cause: /Users/evan/Documents/rl-evals-automated-with-spec-data-boost/source-data/original-replay/real-data-cascade/runs/subworkflow/nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008/direct-nfcore-replay/work_stub/cf/46baed42aca6c7565cf5868e697e49/220422_M11111_0222_000000000-K9H97/*.xml
+Jun-10 22:12:55.151 [Actor Thread 14] DEBUG nextflow.Session - The following nodes are still active:
+[process] BCL_DEMULTIPLEX:MULTIQCSAV
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+Jun-10 22:12:55.156 [Actor Thread 14] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=1; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=1; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=111ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=1; peakMemory=4 GB; ]
+Jun-10 22:12:55.157 [main] DEBUG nextflow.Session - Session await > all processes finished
+Jun-10 22:12:55.158 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Jun-10 22:12:55.158 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Jun-10 22:12:55.159 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=1; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=1; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=111ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=1; peakMemory=4 GB; ]
+Jun-10 22:12:55.166 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Jun-10 22:12:55.176 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

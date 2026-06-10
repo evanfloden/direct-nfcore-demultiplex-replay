@@ -1,0 +1,49 @@
+{
+  "task_id": "nf-subworkflow-demultiplex-bcl-demultiplex-subworkflow-8eec4008",
+  "process_path": "NFCORE_DEMULTIPLEX:DEMULTIPLEX:BCL_DEMULTIPLEX",
+  "upstream_workflow_url": "https://cloud.seqera.io/orgs/seqeralabs/workspaces/testing/watch/2JxQcPv0w4sLZ8",
+  "upstream_workflow_id": "2JxQcPv0w4sLZ8",
+  "workspace_id": "34830707738561",
+  "pipeline": "https://github.com/nf-core/demultiplex",
+  "revision": "1.7.1",
+  "commit_id": "fbec8e442f0599f8b74876e62263af05b9a41d33",
+  "direct_replay_mode": "direct_nfcore_wrapper_importing_original_subworkflow",
+  "why_wrapper_is_required": "The nf-core/demultiplex root exposes DEMULTIPLEX but not BCL_DEMULTIPLEX as a top-level entry. A local Nextflow probe returned 'Unknown workflow entry name: BCL_DEMULTIPLEX'; DEMULTIPLEX exists but declares one input channel and cannot be invoked directly from Platform without a wrapper.",
+  "inputs": [
+    {
+      "role": "flowcell_tar",
+      "uri": "https://github.com/nf-core/test-datasets/raw/demultiplex/testdata/MiSeq/220422_M11111_0222_000000000-K9H97.tar.gz",
+      "source": "Recorded by the authoritative workflow root via flowcell_input.csv in profile test,docker.",
+      "access": "public_https"
+    },
+    {
+      "role": "bclconvert_samplesheet_no_adapters",
+      "uri": "s3://seqera-compute-2026-ua1qrgcxs/real-data-cascade/seqera-platform/demultiplex/test/out/220422_M11111_0222_000000000-K9H97.lane1_no_adapters.csv",
+      "source": "Published output from authoritative workflow root 2JxQcPv0w4sLZ8, generated before BCLCONVERT.",
+      "access": "seqera_platform_workspace_bucket",
+      "etag": "ee5db2e12754e069998b0a96e535238c",
+      "size": 109
+    }
+  ],
+  "validation_targets": [
+    {
+      "role": "parent_bclconvert_fastq",
+      "uri": "s3://seqera-compute-2026-ua1qrgcxs/real-data-cascade/seqera-platform/demultiplex/test/out/220422_M11111_0222_000000000-K9H97/L001/Sample1_S1_L001_R1_001.fastq.gz",
+      "etag": "b9951433d368c560e3f293fd3749725e-5",
+      "size": 41243892
+    },
+    {
+      "role": "parent_bclconvert_reports",
+      "uri_prefix": "s3://seqera-compute-2026-ua1qrgcxs/real-data-cascade/seqera-platform/demultiplex/test/out/220422_M11111_0222_000000000-K9H97/L001/Reports/",
+      "source_index": "source-data/original-replay/real-data-cascade/seqera-workflow-runs/demultiplex/test_docker/real-data-cascade-demultiplex-test-20260608-152903/evidence/published_outputs_index.json"
+    },
+    {
+      "role": "parent_multiqcsav_report",
+      "uri": "s3://seqera-compute-2026-ua1qrgcxs/real-data-cascade/seqera-platform/demultiplex/test/out/multiqcsav/multiqc_report.html",
+      "etag": "f3e01f57d2bc125da176de9a4b08251c",
+      "size": 2200408
+    }
+  ],
+  "local_access_note": "Local aws s3api head-object returned 403 for this bucket from the desktop environment; validation must run inside the Seqera Platform compute environment or use an authorized Data Link/Data Explorer path.",
+  "previous_staged_bundle_status": "non_production_superseded"
+}
